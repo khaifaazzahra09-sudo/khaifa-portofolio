@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Khaifa Sofia Azzahra — Personal Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body id="top">
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a href="#home" class="brand">Porto<span>folio</span></a>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="#home">Home</a>
+          <a href="#focus">Learning</a>
+          <a href="#about">About</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Menu">
+          <i data-feather="menu"></i>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero" id="home">
+        <div class="container hero-content">
+          <span class="eyebrow-pill">Personal Portfolio</span>
+          <h1>Hi, I'm <span>Khaifa Sofia Azzahra.</span></h1>
+          <p class="lead">
+            A Software Engineering student learning the basics of web
+            development, interface design (UI/UX), and digital creativity.
+          </p>
+          <div class="hero-actions">
+            <a href="#focus" class="btn btn-crimson">What I'm Learning</a>
+            <a href="#contact" class="btn btn-light-card">Contact Me</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Learning Focus Section -->
+      <section class="section" id="focus">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-label">Currently Learning</span>
+            <h2>Things I'm <span>Exploring</span></h2>
+          </div>
+
+          <div class="skills-grid">
+            <article class="offset-card shadow-indigo skill-box">
+              <div class="skill-icon">
+                <i data-feather="code"></i>
+              </div>
+              <h3>Basic HTML, CSS &amp; JS</h3>
+              <p>
+                Learning how to structure web pages, build responsive layouts,
+                and add simple interactivity step by step.
+              </p>
+            </article>
+
+            <article class="offset-card shadow-crimson skill-box">
+              <div class="skill-icon">
+                <i data-feather="layout"></i>
+              </div>
+              <h3>Beginner UI / UX</h3>
+              <p>
+                Practicing simple interface layouts and clean visual designs
+                using Figma and Canva.
+              </p>
+            </article>
+
+            <article class="offset-card shadow-indigo skill-box">
+              <div class="skill-icon">
+                <i data-feather="database"></i>
+              </div>
+              <h3>Database &amp; App Basics</h3>
+              <p>
+                Getting familiar with basic database concepts and simple app
+                workflows through school lessons and self-practice.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Me Section -->
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-label">About Me</span>
+            <h2>Knowing <span>Myself</span> Closer</h2>
+          </div>
+
+          <div class="offset-card shadow-crimson about-card">
+            <div class="about-photo-box">
+              <img
+                src="img/tentang-saya.jpg"
+                alt="About Khaifa"
+                class="about-photo"
+              />
+            </div>
+
+            <div class="about-copy">
+              <p>
+                Hello! I'm <strong>Khaifa</strong>, a student who is still
+                learning how websites work and how to make clean, user-friendly
+                interfaces.
+              </p>
+              <p>
+                In my daily learning routine, I practice the fundamentals of
+                HTML, CSS, and JavaScript while slowly exploring data structures
+                and simple layouts.
+              </p>
+              <p>
+                Besides coding, I enjoy experimenting with designs in Figma or
+                Canva and turning creative ideas into small practice projects.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education Section -->
+      <section class="section" id="education">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-label">Education</span>
+            <h2>Education <span>at this time</span></h2>
+          </div>
+
+          <div class="offset-card shadow-indigo edu-card">
+            <div class="edu-left">
+              <div class="edu-icon-box">
+                <i data-feather="book-open"></i>
+              </div>
+              <span class="edu-period">2025 — Now</span>
+            </div>
+
+            <div class="edu-right">
+              <h3>SMKN 1 MAJALENGKA</h3>
+              <p class="edu-major">
+                Concentration of Expertise: Software Engineering (RPL)
+              </p>
+              <p class="edu-desc">
+                Currently pursuing vocational education while learning the
+                fundamentals of web development, databases, programming logic,
+                and interface design.
+              </p>
+
+              <div class="skill-tags">
+                <span>Learning Web Dev</span>
+                <span>Basic MySQL</span>
+                <span>UI/UX Practice</span>
+                <span>Exploring Apps</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="offset-card shadow-crimson contact-card">
+            <span class="section-label">Get In Touch</span>
+            <h2>Contact <span>Me</span></h2>
+            <p class="contact-desc">
+              Want to share learning tips, chat about beginner coding, or just
+              say hi? Feel free to reach out through any of the platforms below.
+            </p>
+
+            <div class="contact-links">
+              <a href="mailto:emailkamu@example.com" class="contact-btn btn-crimson">
+                <i data-feather="mail"></i>
+                <span>Email Me</span>
+              </a>
+              <a
+                href="https://github.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-btn btn-periwinkle"
+              >
+                <i data-feather="github"></i>
+                <span>GitHub</span>
+              </a>
+              <a
+                href="https://instagram.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-btn btn-lavender"
+              >
+                <i data-feather="instagram"></i>
+                <span>Instagram</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>&copy; 2026 Khaifa Sofia Azzahra XI RPL 1. Still learning &amp; building.</p>
+      </div>
+    </footer>
+
+    <a href="#top" class="floating-top" aria-label="Back to Top">
+      <i data-feather="chevron-up"></i>
+      <span>Back to Top</span>
+    </a>
+
+    <script>
+      feather.replace();
+    </script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
